@@ -43,7 +43,7 @@ Open **XBTune** from the app menu, or run `xbtune`. The command line is
 
 | Channel | What's there |
 |---|---|
-| `latest/candidate` | Every build from `main` that passes the checks; a testing issue is opened for each one |
+| `latest/candidate` | Each new version (0.1.1, 0.1.2, 0.2.0, ...); a testing issue is opened for each one |
 | `latest/stable` | Candidates promoted after testing |
 
 Switch with `sudo snap refresh xbtune --channel latest/candidate` (or
