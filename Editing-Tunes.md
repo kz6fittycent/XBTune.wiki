@@ -20,16 +20,22 @@ Maps show RPM rising from left to right, as in most tuning tools.
 - **Select cells**: click one; drag or Shift-click for a block; Ctrl-click
   to add; click a row or column heading for the whole line. Arrow keys
   move the selection.
-- **Type straight into the map** (0.2.2 and later): click a cell and type a number; it
-  appears in the cell. **Enter** sets it (every selected cell, if you
-  selected several), **Esc** cancels, clicking elsewhere sets it too.
-  **Double-click** a cell (or press **F2**) to change the value that's
-  there. A comma works as the decimal point too. Cells can't be typed into
-  while they show a comparison or log overlay.
-- Or type a value in the toolbar's **number** box and use it: **=** set, **+** add, **−**
-  subtract, **×** multiply, **%** change by a percentage. Then smooth,
-  fill across (a straight line along each row) and fill down (along each
-  column).
+- **Type straight into the map** (0.2.3 and later): click a cell and type
+  a number; it appears in the cell (and in the toolbar's **number** box).
+  Then either:
+  - press **Enter** to set it (every selected cell, if you selected
+    several), or
+  - press a toolbar button to use it: **=** set, **+**
+    add, **−** subtract, **×** multiply, **%** change by that percentage.
+
+  **Esc** cancels. Clicking elsewhere closes the cell without changing
+  anything and keeps the number for the buttons. **Double-click** a cell
+  (or press **F2**) to change the value that's there. A comma works as the
+  decimal point too. Cells can't be typed into while they show a
+  comparison or log overlay.
+- You can also type the number into the toolbar's **number** box
+  directly. **Smooth**, **fill across** (a straight line along each row)
+  and **fill down** (along each column) need no number.
 - **Copy/Paste** as tab-separated text (works with spreadsheets).
 - **Link front/rear** edits both cylinders' maps together.
 - Undo/redo: Ctrl+Z / Ctrl+Y (or Ctrl+Shift+Z). Save: Ctrl+S.
