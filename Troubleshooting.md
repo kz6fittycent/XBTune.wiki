@@ -39,7 +39,9 @@ the port open.
 
 ### A tune opens as the wrong ECM
 An EcmDroid `.xpr` doesn't store the ECM's ID. XBTune takes it from the
-file name (`BUEIB_...xpr`), so keep that prefix when renaming one.
+file name (`BUEIB_...xpr`); without that, from the connected ECM, and
+otherwise the street ECM of that size (a BUEIB rather than its factory
+race twin). Keeping the prefix when renaming is the surest way.
 
 ### Something else
 Use **Report a problem** in the side bar (see [[Reporting problems|Reporting-Problems]]).

@@ -20,10 +20,13 @@ Maps show RPM rising from left to right, as in most tuning tools.
 - **Select cells**: click one; drag or Shift-click for a block; Ctrl-click
   to add; click a row or column heading for the whole line. Arrow keys
   move the selection.
-- **Type a number** and press **Enter** to set the selected cells to it
-  (from 0.2.1: just start typing on the map; the number goes into the value
-  box). A comma works as the decimal point too.
-- Or use the value with the toolbar: **=** set, **+** add, **−**
+- **Type straight into the map** (0.2.2 and later): click a cell and type a number; it
+  appears in the cell. **Enter** sets it (every selected cell, if you
+  selected several), **Esc** cancels, clicking elsewhere sets it too.
+  **Double-click** a cell (or press **F2**) to change the value that's
+  there. A comma works as the decimal point too. Cells can't be typed into
+  while they show a comparison or log overlay.
+- Or type a value in the toolbar's **number** box and use it: **=** set, **+** add, **−**
   subtract, **×** multiply, **%** change by a percentage. Then smooth,
   fill across (a straight line along each row) and fill down (along each
   column).
