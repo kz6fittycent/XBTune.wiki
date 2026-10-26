@@ -16,6 +16,15 @@ the main platform: new things are tested there first.
 
 The zip also has `xbtune-cli.exe`, the [[command line|Command-Line]].
 
+### Testing the newest build
+
+The pre-release
+[**windows-test**](https://github.com/kz6fittycent/XBTune/releases/tag/windows-test)
+is rebuilt from every change pushed to the code, often several times a
+day, before it has a version of its own. Its page says which change it
+was built from. Install it the same way. It's for testers: things may be
+half-finished there.
+
 ## Connect to the bike
 
 - **BuellTooth (Bluetooth):** pair it once in **Settings -> Bluetooth &
