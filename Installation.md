@@ -1,7 +1,12 @@
 # Installation
 
-XBTune ships as a snap for 64-bit Linux (amd64). Any distribution with
-snapd works: Ubuntu, Debian, Fedora, Linux Mint, Manjaro and others.
+On Linux, XBTune ships as a snap for 64-bit Linux (amd64). Any
+distribution with snapd works: Ubuntu, Debian, Fedora, Linux Mint,
+Manjaro and others.
+
+On **Windows 10/11 (64-bit)** it's a zip on the
+[releases page](https://github.com/kz6fittycent/XBTune/releases): see
+[[XBTune on Windows|Windows]]. macOS is planned.
 
 ## Install
 
@@ -43,8 +48,12 @@ Open **XBTune** from the app menu, or run `xbtune`. The command line is
 
 | Channel | What's there |
 |---|---|
-| `latest/candidate` | Each new version (0.1.1, 0.1.2, 0.2.0, ...); a testing issue is opened for each one |
+| `latest/candidate` | Each new version (0.2.0, 0.2.1, ...); a testing issue is opened for each one |
 | `latest/stable` | Candidates promoted after testing |
+
+Each new version also gets a GitHub pre-release with the Windows zip.
+When the version goes to `stable`, the GitHub release becomes the latest
+full release too.
 
 Switch with `sudo snap refresh xbtune --channel latest/candidate` (or
 `latest/stable`). Your tunes, logs and settings are kept.
@@ -65,4 +74,5 @@ snapcraft pack                     # the snap
 ```
 
 Needs a current stable Rust, plus `pkg-config`, `libdbus-1-dev`, `libudev-dev`,
-`libfreetype-dev` and `libfontconfig-dev` (Debian/Ubuntu names).
+`libfreetype-dev` and `libfontconfig-dev` (Debian/Ubuntu names). On
+Windows, a current stable Rust (MSVC) is enough.

@@ -1,6 +1,7 @@
 # Files and folders
 
-Your files live in **`~/XBTune`** (change it in Settings -> Your files):
+Your files live in **`~/XBTune`** on Linux and **`Documents\XBTune`**
+on Windows (change it in Settings -> Your files):
 
 | Folder | What's in it |
 |---|---|
@@ -9,11 +10,15 @@ Your files live in **`~/XBTune`** (change it in Settings -> Your files):
 | `Logs/` | Recorded logs (`.csv`) and exports (`.msl`) |
 | `History/` | One folder per verified burn: before/after images and `burn.txt` |
 | `Remote/` | Remote sessions' journals and logs a tuner received |
+| `Bikes/` | One folder per [[bike profile|Bike-Profiles]], each with its own `Tunes/ Backups/ Logs/ History/ Remote/` and a `bike.toml` |
+
+With a bike profile in use, new files go in that bike's folder; the
+command line follows the same profile.
 
 This folder survives snap refreshes, reverts and even removing the snap.
 
 XBTune's own files (settings, safety locks, the app log) are in
-`~/snap/xbtune/common/`.
+`~/snap/xbtune/common/` (snap) or `%APPDATA%\xbtune` (Windows).
 
 ## Formats
 

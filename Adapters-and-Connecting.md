@@ -11,6 +11,9 @@
 - **USB serial cable:** FTDI, CH340 or CP210x based cables, seen as
   `/dev/ttyUSB*` or `/dev/ttyACM*`.
 
+On Windows a paired Bluetooth adapter shows up as a COM port instead: see
+[[XBTune on Windows|Windows]].
+
 Both run at the K-line speed (9600 baud for street ECMs), so live data
 runs at about 6-7 updates per second either way.
 
@@ -23,7 +26,8 @@ runs at about 6-7 updates per second either way.
    (DDFI, DDFI-2 or DDFI-3), and the link rate.
 
 XBTune remembers the last adapter (**Last used**) and can connect to it at
-start (Settings -> Startup).
+start (Settings -> Startup). With [[bike profiles|Bike-Profiles]], each
+bike remembers its own adapter.
 
 If the link drops (ignition off, out of range), XBTune shows
 *reconnecting* and comes back by itself.
@@ -40,6 +44,12 @@ The **ECM type** card is first on the Connect screen:
 
 If the wrong type is picked, the ECM never answers. After three silent
 tries XBTune stops and says so.
+
+## Wideband O2
+
+The **Wideband O2** card picks an Innovate LC-2 beside the ECM, and
+whether readings and targets show as **AFR** or **lambda**. See
+[[Wideband O2|Wideband]].
 
 ## Demo
 

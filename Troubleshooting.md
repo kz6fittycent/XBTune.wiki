@@ -27,5 +27,19 @@ frames are logged as `# event:` lines; nothing is retried late.
 Tests, resets and writing are off until you unlock them in
 **Settings -> Safety locks**.
 
+### Windows: "Windows protected your PC"
+The build isn't code-signed: **More info -> Run anyway**.
+
+### Windows: which COM port?
+A paired BuellTooth gets two ports. Use the one XBTune marks
+**outgoing: use this one**; the *incoming* one never answers. No ports at
+all: pair the adapter first (Settings -> Bluetooth & devices), then
+**Refresh**. "Access denied": another program (EcmDroid, a terminal) has
+the port open.
+
+### A tune opens as the wrong ECM
+An EcmDroid `.xpr` doesn't store the ECM's ID. XBTune takes it from the
+file name (`BUEIB_...xpr`), so keep that prefix when renaming one.
+
 ### Something else
 Use **Report a problem** in the side bar (see [[Reporting problems|Reporting-Problems]]).

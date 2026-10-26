@@ -10,6 +10,9 @@ addresses are masked. Nothing is sent until you click **Send**.
 
 If XBTune crashes, it offers to send a crash report at the next start.
 
+The app log is `~/snap/xbtune/common/data/app-log/app.log` (snap) or
+`%APPDATA%\xbtune\data\app-log\app.log` (Windows).
+
 You can also open an issue directly:
 <https://github.com/kz6fittycent/XBTune/issues>. Logs (`~/XBTune/Logs`) and
 screenshots help.

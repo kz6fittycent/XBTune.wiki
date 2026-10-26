@@ -15,11 +15,22 @@ Editing happens on a **file**. Nothing changes on the bike until you
 
 ![Fuel map](https://raw.githubusercontent.com/wiki/kz6fittycent/XBTune/images/tune-map.png)
 
-- Select cells by dragging, shift-click, or click row/column headers.
-- Toolbar: set, add, multiply, percent, smooth, interpolate rows/columns.
+Maps show RPM rising from left to right, as in most tuning tools.
+
+- **Select cells**: click one; drag or Shift-click for a block; Ctrl-click
+  to add; click a row or column heading for the whole line. Arrow keys
+  move the selection.
+- **Type a number** and press **Enter** to set the selected cells to it
+  (from 0.2.1: just start typing on the map; the number goes into the value
+  box). A comma works as the decimal point too.
+- Or use the value with the toolbar: **=** set, **+** add, **−**
+  subtract, **×** multiply, **%** change by a percentage. Then smooth,
+  fill across (a straight line along each row) and fill down (along each
+  column).
 - **Copy/Paste** as tab-separated text (works with spreadsheets).
 - **Link front/rear** edits both cylinders' maps together.
-- Undo/redo: Ctrl+Z / Ctrl+Y. Save: Ctrl+S.
+- Undo/redo: Ctrl+Z / Ctrl+Y (or Ctrl+Shift+Z). Save: Ctrl+S.
+- The **?** button lists all of this and the shortcuts.
 - While connected, a circle marks the engine's current RPM/load cell.
 - Edited values are highlighted; **Compare** with another tune marks
   differences (≠) or shows a difference view.
@@ -39,7 +50,9 @@ ECM's own scale; flag bytes show as checkboxes.
 
 **Setup** shows the ECM's main settings by name, as EcmDroid's Setup
 screen does: switches and values, and the airbox pressure / baro sensor
-status.
+status. Changes there edit the open tune like any other edit (Undo works);
+**Burn to ECM...** writes them. The **Wideband logging mode** card at the
+top is described on the [[Wideband O2|Wideband]] page.
 
 ![Setup](https://raw.githubusercontent.com/wiki/kz6fittycent/XBTune/images/setup.png)
 

@@ -6,7 +6,7 @@ shows all options. Connection options: `--bt ADDR` (Bluetooth),
 
 | Command | What it does |
 |---|---|
-| `doctor` | Snap interfaces and paths |
+| `doctor` | Snap interfaces, paths and the bike profile in use |
 | `scan` / `ports` | Bluetooth adapters / USB serial ports |
 | `ecms` / `defs ID` | Supported ECMs / one ECM's definition |
 | `info` | Identify the ECM and check the link |
@@ -25,9 +25,14 @@ shows all options. Connection options: `--bt ADDR` (Bluetooth),
 | `burn TUNE --vars a,b` / `--all` | Write to the ECM (backup, review, verify) |
 | `restore BACKUP` | Write a backup back |
 | `logstats LOG...` | Log summary, O2 statistics, anomalies |
-| `autotune --tune T LOG... -o OUT` | Fuel map corrections (`--wideband --target --lag`) |
+| `autotune --tune T LOG... -o OUT` | Fuel map corrections (`--wideband --target --lag`; targets as `load:AFR` or `load:lambda`, e.g. `40:14.7,80:13.5` or `40:1.00,80:0.92`) |
 | `log-convert IN -o OUT` | .csv / .bin / .msl conversions |
 | `remote host` / `remote join CODE` | Remote tuning from the terminal |
+
+The command line uses the [[bike profile|Bike-Profiles]] picked in the
+app: backups, logs and burn history go in that bike's folder. On Windows
+it's `xbtune-cli.exe` in the same folder as the app, with `--serial COM5`
+for a port.
 
 Commands that change the bike ask you to type a word (`yes`, `burn`,
 `restore`, `reset`) unless you pass `--yes`.

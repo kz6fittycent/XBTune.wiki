@@ -4,8 +4,10 @@
 - [[Installation]]
 - [[Adapters and connecting|Adapters-and-Connecting]]
 - [[Getting started|Getting-Started]]
+- [[Windows]]
 
 **Using XBTune**
+- [[Bike profiles|Bike-Profiles]]
 - [[Live data|Live-Data]]
 - [[Diagnostics and resets|Diagnostics-and-Resets]]
 - [[Editing tunes|Editing-Tunes]]
