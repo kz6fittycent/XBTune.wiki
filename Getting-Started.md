@@ -32,8 +32,8 @@ the side bar.
 
 The side bar groups the views: **Connect**; **Ride** (Dashboard, Live
 data, Charts, Logs); **Tune** (Tune, Setup, Remote); **Service**
-(Diagnostics, Resets). Getting started, Report a problem and Settings sit
-at the bottom, with the version and whether writing is locked. The
+(Diagnostics, Resets). Support XBTune, Getting started, Report a problem
+and Settings sit at the bottom, with the version and whether writing is locked. The
 sun/moon button in the header switches between dark and light.
 
 ## Safety locks

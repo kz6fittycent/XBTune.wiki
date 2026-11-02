@@ -9,6 +9,9 @@ adapters) or a USB serial cable.
 No price, no ads, no account. Linux comes first: features land and are
 tested there first; Windows gets the same version.
 
+If XBTune is useful to you, a tip on [Ko-fi](https://ko-fi.com/kz6fittycent),
+one-time or monthly, helps keep it going (**Support XBTune** in the app).
+
 ![Dashboard](https://raw.githubusercontent.com/wiki/kz6fittycent/XBTune/images/dashboard.png)
 
 > **A bad tune can damage your engine.** Running lean or with too much
