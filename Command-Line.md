@@ -25,7 +25,7 @@ shows all options. Connection options: `--bt ADDR` (Bluetooth),
 | `burn TUNE --vars a,b` / `--all` | Write to the ECM (backup, review, verify) |
 | `restore BACKUP` | Write a backup back |
 | `logstats LOG...` | Log summary, O2 statistics, anomalies |
-| `autotune --tune T LOG... -o OUT` | Fuel map corrections (`--wideband --target --lag`; targets as `load:AFR` or `load:lambda`, e.g. `40:14.7,80:13.5` or `40:1.00,80:0.92`) |
+| `autotune --tune T LOG... -o OUT` | Fuel map corrections (`--min-clt --max-wue --min-hits --max-change`; `--wideband --target --lag`; targets as `load:AFR` or `load:lambda`, e.g. `40:14.7,80:13.5` or `40:1.00,80:0.92`) |
 | `log-convert IN -o OUT` | .csv / .bin / .msl conversions |
 | `remote host` / `remote join CODE` | Remote tuning from the terminal |
 

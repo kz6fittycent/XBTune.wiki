@@ -69,7 +69,9 @@ top is described on the [[Wideband O2|Wideband]] page.
 
 On a fuel map: **Fold AFV into the maps...** multiplies the fuel maps by
 the AFV the ECM has learned and sets AFV to 100%. Preview first, then one
-undo step. Write the result and do an AFV reset.
+undo step. Burning the result writes AFV 100% too. Do this before
+auto-tuning, not after: auto-tuned cells already hold their whole
+correction (see [[Logs and auto-tune|Logs-and-Auto-Tune]]).
 
 ![Fold AFV](https://raw.githubusercontent.com/wiki/kz6fittycent/XBTune/images/fold-afv.png)
 

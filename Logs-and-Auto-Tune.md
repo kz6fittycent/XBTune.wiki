@@ -30,8 +30,13 @@ with the wideband).
 **Auto-tune...** on a fuel map proposes corrections from the open logs.
 
 - **Narrowband (stock O2):** uses the ECM's closed-loop correction (EGO).
-  Only samples with a warm engine (80 °C or more), closed loop, steady RPM
-  and throttle and no accel/decel/WOT enrichment count.
+  Only samples that are in closed loop (the ECM's own flag), steady RPM
+  and throttle, with a warm engine (80 °C or more), warm-up enrichment
+  done (102% or less) and no accel/decel/WOT enrichment, count. The first
+  second after closed loop starts is skipped while EGO settles.
+- **Front and rear:** the XB has one O2 sensor, so both maps get the same
+  correction. On DDFI-3 ECMs with their own front loop, the front map is
+  corrected from the front cylinder's own EGO, AFV and load.
 - **Wideband:** corrects toward a target AFR (or lambda) per load, open
   loop and WOT included, with a sensor delay setting. Cells running lean
   at high load (AFR above 14 at load 80 or more) are listed separately.
@@ -47,10 +52,25 @@ Every cell needs enough samples (30 by default) and changes are capped
 If a log lacks a channel auto-tune needs (RPM, Load, EGO Corr.), the
 dialog says which.
 
-EGO starts from AFV, so after writing corrections do an **AFV reset**,
-ride and log again: EGO in those cells should sit nearer 100%.
+### AFV: fold first, don't reset afterwards
+
+In closed loop the ECM uses EGO alone, not EGO on top of AFV, so a cell's
+average EGO is already its whole correction. AFV only adds fuel in open
+loop (warm-up, high load, WOT). Resetting AFV after writing corrections
+would take that fuel out of the open-loop areas.
+
+If AFV isn't 100%, the best order is:
+
+1. **Fold AFV into the maps** (Tune) and burn that.
+2. Ride and log.
+3. Auto-tune and burn the corrections. Leave AFV alone.
+
+After that, ride and log again: EGO in the corrected cells should sit
+nearer 100%. If the logs were made with a different AFV than the tune
+holds (folded or reset since), auto-tune says so: log again first.
 
 ## Getting good logs
 
-Warm the engine fully, then hold different steady throttle/RPM points for
-10 s or more each. Closed-loop cells are cruise and light load.
+Warm the engine fully (until it has stopped adding warm-up fuel; the
+dialog counts samples "warming up"), then hold different steady
+throttle/RPM points for 10 s or more each. Closed-loop cells are cruise and light load.
