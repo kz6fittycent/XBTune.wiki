@@ -14,7 +14,9 @@ the main platform: new things are tested there first.
 3. Run `xbtune.exe`. The build isn't code-signed, so Windows may show
    **"Windows protected your PC"**: click **More info -> Run anyway**.
 
-The zip also has `xbtune-cli.exe`, the [[command line|Command-Line]].
+The zip also has `xbtune-cli.exe`, the [[command line|Command-Line]], and
+`XBTune-Guide.pdf`: this wiki as one PDF, as it was when that build was
+made, for reading offline. It's on the release page too.
 
 ### Testing the newest build
 
